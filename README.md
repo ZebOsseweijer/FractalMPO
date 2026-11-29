@@ -73,9 +73,9 @@ test/                    consistency checks of the library against dense calcula
 | 1(a), 1(d) | lattice with fluxes; MPO automaton | – | `lattice/local/Sierpinski_flux.jl`, `lattice/local/visualize_mpo_automaton.jl` |
 | 3(a,b) | DOS, *g* = 17, without and with flux | `dos/run_dos_typicality_g17_batches_{noflux,flux}.sh`, `dos/run_dos_typicality_g17_combine_{noflux,flux}.sh` | `dos/cluster/batch_dos_kpm_typicality_g17.jl`, `dos/cluster/combine_dos_kpm_typicality_g17.jl`, `dos/local/plot_DOS.jl` |
 | 3(c) | A(k, E) along Γ–K–M–Γ, *g* = 10 | `local_kspace/run_paper_kspace_moments_g10.sh` | `local_kspace/cluster/paper_kspace_moments_g10.jl`, `local_kspace/local/paper_kspace_sparse_moments_g10.jl`, `local_kspace/local/plot_paper_kspace_g10.jl` |
-| 3(d), main | RSCN vs. Fermi energy, *g* = 10 | `rscn/run_RSCN_fillings_g10.sh` | `dos/local/flux_exact_spectrum_C3.jl`, `dos/local/safe_fillings.jl` (in-gap fillings), `rscn/cluster/rscn_scan_fillings.jl`, `rscn/cluster/rscn_scan_fillings_combine.jl` |
-| 3(d), inset | RSCN by the hybrid method | – | `rscn/local/window_eigvecs_c3.jl`, `rscn/local/sp2_p0_cache.jl`, `rscn/local/rscn_hybrid_window_mpo.jl`, `rscn/local/plot_hybrid_mpo_regions.jl` |
-| 4(a,c) | local Chern marker, *g* = 10 | – | `rscn/local/window_eigvecs_c3.jl`, `rscn/local/sp2_p0_cache.jl`, `local_chern/local/window_projector_mpo.jl`, `local_chern/local/hybrid_local_C_paper.jl`, `local_chern/local/replot_hybrid_local_C.jl` |
+| 3(d), main | RSCN vs. Fermi energy, *g* = 10 | `rscn/run_RSCN_fillings_g10.sh` | `rscn/cluster/rscn_scan_fillings.jl`, `rscn/cluster/rscn_scan_fillings_combine.jl` |
+| 3(d), inset | RSCN by the hybrid method | – | `rscn/local/rscn_hybrid_window_mpo.jl`, `rscn/local/plot_hybrid_mpo_regions.jl` |
+| 4(a,c) | local Chern marker, *g* = 10 | – | `local_chern/local/window_projector_mpo.jl`, `local_chern/local/hybrid_local_C_paper.jl`, `local_chern/local/replot_hybrid_local_C.jl` |
 | 4(b,d) | LDOS, *g* = 10 | – | `dos/local/ldos_blocks_paper.jl`, `dos/local/replot_ldos_blocks.jl` |
 
 Within a row, scripts are listed in the order they are run. Figure 2 is a schematic.
