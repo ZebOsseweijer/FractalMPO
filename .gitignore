@@ -1,0 +1,25 @@
+*.jld2
+*.out
+*.err
+*.aux
+
+*.pdf
+*.png
+
+core
+.claude/
+LocalPreferences.toml
+Manifest-v*.toml.bak
+
+data/*
+logs/
+
+# LaTeX build artifacts (docs/)
+docs/*.log
+texput.log
+
+*.log
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
