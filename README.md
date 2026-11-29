@@ -86,4 +86,5 @@ If you use this code, please cite the paper above (arXiv:2611.12546).
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+Copyright (C) 2026 Aalto University. Released under the GNU General Public License v3.0,
+see [LICENSE](LICENSE).
